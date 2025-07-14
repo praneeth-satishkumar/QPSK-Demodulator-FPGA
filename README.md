@@ -36,7 +36,6 @@ This repository contains a complete implementation of a QPSK (Quadrature Phase S
 qpsk-demodulator/
 
 ├── src/
-
 │ ├── qpsk_demodulator.v # Core FSM with DSP and QPSK logic
 
 │ ├── uart_rx.v # UART Receiver with 8N1 format
