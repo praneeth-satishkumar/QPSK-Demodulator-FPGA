@@ -64,7 +64,7 @@ The waveform below illustrates:
 - DSP multiply-accumulate steps
 - Final decoded symbol appearing on `bit_out` with `bit_valid = 1`
 
-![Simulation Waveform](document/testbench_waveform.png)
+![Simulation Waveform](Document/testbench_waveform.png)
 
 ---
 
