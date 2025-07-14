@@ -34,23 +34,41 @@ This repository contains a complete implementation of a QPSK (Quadrature Phase S
 ## 📁 Repository Structure
 
 qpsk-demodulator/
+
 ├── src/
+
 │ ├── qpsk_demodulator.v # Core FSM with DSP and QPSK logic
+
 │ ├── uart_rx.v # UART Receiver with 8N1 format
+
 │ ├── baudrate_gen.v # 9600 baud generator for 100MHz clock
+
 │ ├── reset_button.v # Debouncer for Basys-3 push button
+
 │ ├── led_output.v # Bit output to LEDs
+
 │ └── top.v # Top-level module
+
 ├── constraints/
+
 │ └── basys-3_constraints.xdc # Pin constraints for Basys-3
+
 ├── testbench/
+
 │ └── top_tb.v # Testbench for simulation
+
 ├── matlab/
+
 │ └── qpsk_modulator.m # MATLAB script to generate and transmit QPSK data
+
 ├── images/
+
 │ ├── testbench_waveform.png # GTKWave simulation output
+
 │ └── basys3_setup.jpg
+
 ├── README.md
+
 └── LICENSE
 
 ---
